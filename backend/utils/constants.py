@@ -1,0 +1,15 @@
+# utils/constants.py
+
+DEFAULT_PERIOD = "1y"
+DEFAULT_INTERVAL = "1d"
+
+DATABASE_NAME = "trading.db"
+
+DEFAULT_EXCHANGE = "NSE"
+
+BUY = "BUY"
+SELL = "SELL"
+HOLD = "HOLD"
+
+RSI_OVERBOUGHT = 70
+RSI_OVERSOLD = 30

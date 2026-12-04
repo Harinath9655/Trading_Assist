@@ -1,0 +1,38 @@
+
+@import "tailwindcss";
+
+.light-theme {
+  --page-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-color: #1e293b;
+  --muted-text: #64748b;
+  --border-color: #e2e8f0;
+  --hover-bg: #f1f5f9;
+  --input-bg: #ffffff;
+}
+
+.dark-theme {
+  --page-bg: #0f172a;
+  --card-bg: #141e30;
+  --text-color: #f1f5f9;
+  --muted-text: #94a3b8;
+  --border-color: #334155;
+  --hover-bg: #1e293b;
+  --input-bg: #1e293b;
+}
+
+body {
+  margin: 0;
+  background-color: var(--page-bg);
+  color: var(--text-color);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.light-theme,
+.dark-theme {
+  min-height: 100vh;
+  background-color: var(--page-bg);
+  color: var(--text-color);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
